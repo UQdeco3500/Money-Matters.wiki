@@ -1,0 +1,40 @@
+# Presentation
+
+![1](https://github.com/UQdeco3500/Money-Matters/assets/110148713/b7322a1e-4224-455d-afc8-4bab898c2d61)
+
+![2](https://github.com/UQdeco3500/Money-Matters/assets/110148713/1b3854b6-e604-40cc-8608-8cf4c5f9720c)
+
+Our chosen domain is financial literacy in primary school-aged children. Financial literacy across the board has been deteriorating in Australia and has only been amplified by the cost of living crises in the past few years. Our research addresses the development of financial habits and effective learning methods, as well as the current methods of money management in family units and the use of technology in enhancing a collaborative learning experience.
+
+Parental socialisation refers to parents' influence on their children’s behaviours, particularly in their formative years and specifically around money habits. We found that most families employ traditional physical money management methods, such as keeping their bills on the fridge or keeping money jars to avoid an ‘out of sight, out of mind’ approach. We also found that primary school-aged children generally valued instant monetary rewards and lacked interest in long-term savings. Finally, we saw that parents were enthusiastic about getting involved with their children's learning journey & valued the connection this created, but sometimes lacked the knowledge or resources to do so.
+
+![3](https://github.com/UQdeco3500/Money-Matters/assets/110148713/838cdf30-4f34-417b-8ed7-9da9e42e87f0)
+
+We have identified a design opportunity to enhance parental socialisation mechanisms to, in turn, improve children's financial literacy. We want to explore where technology can enter family environments and enhance or replace traditional financial systems to offer a more influential medium for parental socialisation to flourish.  
+
+Physical and visual forms have proven successful and popular in encouraging interaction, conversation, awareness, and coordination of family finances for parents and children, which are crucial social factors we intend to build upon. As a result, our initial concepts involve tangible private technology that is location-specific to homes and context-diverse to accommodate unique family approaches.
+
+As for our user groups, we focus on parents with sufficient financial literacy skills who value fostering financial responsibility and independence, education and learning, protection, gratitude, and love for their children. Their traits include managing family finances, short and long-term outlooks, and, ultimately, educating children to give them the best opportunity in life.
+
+Regarding kids, we are focusing on ages 6-12, a core window to develop and introduce financial literacy skills and behaviours. Workflows and experiences are unique to family approaches but may involve spending, saving pocket money, making small purchases, and discussing family budget decisions. In terms of their values, this includes saving for wants, comprehending economic value, making good decisions, setting goals, and recognising working to earn money.
+
+
+![4](https://github.com/UQdeco3500/Money-Matters/assets/110148713/731df3ef-1361-4e71-b40e-f28295763481)
+
+In the landscape of enhancing financial literacy among Australian children, prior endeavours have aimed to equip young minds with vital money management skills, albeit with mixed results. Initiatives like Dollarmites, Pluton, and MoneyTime all sought to educate children and students about the advantages of financial literacy. Nevertheless, each exhibited shortcomings that prevented seamless integration into Australian households.
+
+However, a major modern challenge emerges due to the widespread impact of online gaming platforms. These platforms introduce virtual currencies and microtransactions, creating a blurred distinction between virtual wealth and real-world money. Children engaging in these games may unintentionally form a skewed understanding of currency values. The gamified nature of virtual economies often fosters impulsive spending tendencies, as the dissociation between in-game purchases and tangible money becomes blurred. This phenomenon could potentially hinder children's capacity to distinguish between financial decisions in the gaming world and their real-life implications.
+
+
+![5](https://github.com/UQdeco3500/Money-Matters/assets/110148713/7297b77f-0c98-4963-bb08-03997248732c)
+
+Through our research, we aim to discover how household financial systems are chosen, how aware kids are of family finances, effective family practices to enhance a kid’s knowledge, technologies used in households, and any possible apprehensions parents would have to adopting potential solutions. This is done with the intention to ground user’s needs, challenges, pain points, and desires in order to make relevant and informed designed.
+ 
+To further explore the problem space, 1 on 1 open ended interviews will be conducted to gauge children’s perceptions and awareness of their financial habits. As well as interviews with their parents to understand the existing landscape. Interactive probes will be also used to help inform the types of learning methods that can create connection. Additionally, we will create affinity diagrams to organise our findings and ideas into big picture insights within the problem space. To create a bridge between our research and design process, our team plans to implement the “How might we” exercise to help reframe research insights into innovative opportunity areas. 
+
+
+# Feedback
+
+Tutors
+
+Students
