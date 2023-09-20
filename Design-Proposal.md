@@ -48,6 +48,22 @@ To further explore the problem space, 1 on 1 open-ended interviews will be condu
 ## Students
 * Needed more elaboration on a few points as alot was unclear
 * You'd be limiting it to only parents who are only financially literate? Wouldn't the children of parents with lower financial literacy be vulnerable?
-* What's the social and mobile aspects in your concept?
+* What are the social and mobile aspects in your concept?
 * Allowing parents to teach their children on finances and saving is an effective way to encourage social interaction. But, what incentive do children have to actually take part? Is it just the money being saved?
-* This project fits well with social context as it helps parents to educate and manage children to store money together. To better align with mobile context, I think you would widen the features to let families manage the money outside home as well. For example, when going shopping, the app could help to count the money as well
+* This project fits well with social context as it helps parents to educate and manage children to store money together. To better align with mobile context, I think you would widen the features to let families manage the money outside home as well. For example, when going shopping, the app could help to count the money as well.
+* A unique domain space with a well-defined concept. The previous attempts hardly talks about what the gaps in existing solution that would make families adopt their solution. The target audience says primary age students but learning abilities are different at such stage. How do they plan to incorporate that, is something I'd like to know.
+* It's an interesting idea. However, I don't think it is in social context. It's more like an educational product for children. The only way parents know about finance is from different products. I think it's better to think a new way of function. For example, a community for people to interact with.
+* Methods: how will probes help you? What insights will you get? Concept is still somewhat not clear, need some refining in the mobile area.
+* Some social aspects but can elaborate more.
+* The structure is perfect. Each analysis is made reasonable.
+* Unclear on how it is situated in a mobile context.
+* Some families may not stay together in one location. Therefore, maybe you can introduce collaboration features to further extend the mobile aspects for your project.
+* Financial literacy seems to be a severe problem not only for kids but also adults. In your design, parents will be able to own the spending of the child. One thing to consider is how to connect the figures (value of money) into something target children that could be interpreted. 
+* The domain of financial literacy and its importance in making informed decisions regularly money in Australia is well-defined in PowerPoint.
+* The team discover and identify the needs for financial system. However, they do not mention the designed features. They should provide the design with social and mobile concept. 
+* The technology that they are trying to present is not apparent. The concept lacks any detail.
+* I thought their speech is very good. Develop an interactive and engaging mobile app that teaches children about money management through game, simulation and interactive lessons. The app could cover topics such as budgeting, and making responsible spending choices.
+* Cyber security?
+* Improve children's financial literacy. How to make sure the security of deposit (swindle, failed fund).
+
+
