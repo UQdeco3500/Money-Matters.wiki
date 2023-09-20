@@ -34,13 +34,16 @@ However, a major modern challenge emerges due to the widespread impact of online
 
 ![5](https://github.com/UQdeco3500/Money-Matters/assets/110148713/7297b77f-0c98-4963-bb08-03997248732c)
 
-Through our research, we aim to discover how household financial systems are chosen, how aware kids are of family finances, effective family practices to enhance a kid’s knowledge, technologies used in households, and any possible apprehensions parents would have to adopting potential solutions. This is done with the intention to ground user’s needs, challenges, pain points, and desires in order to make relevant and informed designed.
+Through our research, we aim to discover how household financial systems are chosen, how aware kids are of family finances, effective family practices to enhance a kid’s knowledge, technologies used in households, and any possible apprehensions parents would have to adopt potential solutions. This is done with the intention of grounding user’s needs, challenges, pain points, and desires in order to make relevant and informed designs.
  
-To further explore the problem space, 1 on 1 open ended interviews will be conducted to gauge children’s perceptions and awareness of their financial habits. As well as interviews with their parents to understand the existing landscape. Interactive probes will be also used to help inform the types of learning methods that can create connection. Additionally, we will create affinity diagrams to organise our findings and ideas into big picture insights within the problem space. To create a bridge between our research and design process, our team plans to implement the “How might we” exercise to help reframe research insights into innovative opportunity areas. 
+To further explore the problem space, 1 on 1 open-ended interviews will be conducted to gauge children’s perceptions and awareness of their financial habits. As well as interviews with their parents to understand the existing landscape. Interactive probes will be also used to help inform the types of learning methods that can create connections. Additionally, we will create affinity diagrams to organise our findings and ideas into big-picture insights within the problem space. To create a bridge between our research and design process, our team plans to implement the “How might we” exercise to help reframe research insights into innovative opportunity areas. 
 
 
 # Feedback
 
 ## Tutors
+* Overall liked the idea and problem space
+* Pointed out that affordability and implementation of the solution could be a concern due to socioeconomic reasons. This is something we can consider but is out of scope of the project
 
 ## Students
+* 
