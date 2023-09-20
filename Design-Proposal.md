@@ -1,7 +1,9 @@
 # Presentation
 
+##Introduction
 ![1](https://github.com/UQdeco3500/Money-Matters/assets/110148713/b7322a1e-4224-455d-afc8-4bab898c2d61)
 
+## 
 ![2](https://github.com/UQdeco3500/Money-Matters/assets/110148713/1b3854b6-e604-40cc-8608-8cf4c5f9720c)
 
 Our chosen domain is financial literacy in primary school-aged children. Financial literacy across the board has been deteriorating in Australia and has only been amplified by the cost of living crises in the past few years. Our research addresses the development of financial habits and effective learning methods, as well as the current methods of money management in family units and the use of technology in enhancing a collaborative learning experience.
