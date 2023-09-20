@@ -46,4 +46,8 @@ To further explore the problem space, 1 on 1 open-ended interviews will be condu
 * Pointed out that affordability and implementation of the solution could be a concern due to socioeconomic reasons. This is something we can consider but is out of scope of the project
 
 ## Students
-* 
+* Needed more elaboration on a few points as alot was unclear
+* You'd be limiting it to only parents who are only financially literate? Wouldn't the children of parents with lower financial literacy be vulnerable?
+* What's the social and mobile aspects in your concept?
+* Allowing parents to teach their children on finances and saving is an effective way to encourage social interaction. But, what incentive do children have to actually take part? Is it just the money being saved?
+* This project fits well with social context as it helps parents to educate and manage children to store money together. To better align with mobile context, I think you would widen the features to let families manage the money outside home as well. For example, when going shopping, the app could help to count the money as well
