@@ -3,12 +3,14 @@
 ## Introduction
 ![1](https://github.com/UQdeco3500/Money-Matters/assets/110148713/b7322a1e-4224-455d-afc8-4bab898c2d61)
 
-## 
+## Domain & Problem Space
 ![2](https://github.com/UQdeco3500/Money-Matters/assets/110148713/1b3854b6-e604-40cc-8608-8cf4c5f9720c)
 
 Our chosen domain is financial literacy in primary school-aged children. Financial literacy across the board has been deteriorating in Australia and has only been amplified by the cost of living crises in the past few years. Our research addresses the development of financial habits and effective learning methods, as well as the current methods of money management in family units and the use of technology in enhancing a collaborative learning experience.
 
 Parental socialisation refers to parents' influence on their children’s behaviours, particularly in their formative years and specifically around money habits. We found that most families employ traditional physical money management methods, such as keeping their bills on the fridge or keeping money jars to avoid an ‘out of sight, out of mind’ approach. We also found that primary school-aged children generally valued instant monetary rewards and lacked interest in long-term savings. Finally, we saw that parents were enthusiastic about getting involved with their children's learning journey & valued the connection this created, but sometimes lacked the knowledge or resources to do so.
+
+## Design Opportunity
 
 ![3](https://github.com/UQdeco3500/Money-Matters/assets/110148713/838cdf30-4f34-417b-8ed7-9da9e42e87f0)
 
@@ -20,6 +22,7 @@ As for our user groups, we focus on parents with sufficient financial literacy s
 
 Regarding kids, we are focusing on ages 6-12, a core window to develop and introduce financial literacy skills and behaviours. Workflows and experiences are unique to family approaches but may involve spending, saving pocket money, making small purchases, and discussing family budget decisions. In terms of their values, this includes saving for wants, comprehending economic value, making good decisions, setting goals, and recognising working to earn money.
 
+## Previous Concepts & Attempts in this Space
 
 ![4](https://github.com/UQdeco3500/Money-Matters/assets/110148713/731df3ef-1361-4e71-b40e-f28295763481)
 
@@ -27,6 +30,7 @@ In the landscape of enhancing financial literacy among Australian children, prio
 
 However, a major modern challenge emerges due to the widespread impact of online gaming platforms. These platforms introduce virtual currencies and microtransactions, creating a blurred distinction between virtual wealth and real-world money. Children engaging in these games may unintentionally form a skewed understanding of currency values. The gamified nature of virtual economies often fosters impulsive spending tendencies, as the dissociation between in-game purchases and tangible money becomes blurred. This phenomenon could potentially hinder children's capacity to distinguish between financial decisions in the gaming world and their real-life implications.
 
+## Plan of Work & Methods for Discovery
 
 ![5](https://github.com/UQdeco3500/Money-Matters/assets/110148713/7297b77f-0c98-4963-bb08-03997248732c)
 
