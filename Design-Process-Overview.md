@@ -45,10 +45,15 @@ Based on our literature review which highlighted the importance of physical tech
 
 To accommodate this, our next iteration of the platform was a digital piggy bank which would have a large screen for families to interact with collaboratively which is shown below. The novelty of this format is appealing to the young age demographic which by extension promotes positive associations with learning, and also is portable to allow for families to move it around their space as required.
 
-
+<img width="804" alt="Mockup1" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/7337388b-ad9e-4d62-afd1-bf008a2d0f38">
+<img width="800" alt="Mockup2" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/c817063d-dbdf-4807-be21-a3c2b5204bc4">
 
 ## Phase 4: Interface Design Mockups
-The below mockups show our intended interface design for individual users devices.
+The below mockups show the progression of our interface design in response to continuous user testing over the course of the semester. The interface is a single user view which allows individuals to check off their own progress.
+
+<img width="795" alt="InterfaceV1" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/1d8563f8-99e1-4704-90a0-8cb998a3ba50">
+<img width="799" alt="InterfaceV2" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/67625848-a7b3-454d-b32a-c3aa9124bcab">
+
 
 ## Phase 5: Prototype Development
 In developing our prototype, the most significant social interactions were isolated in order to develop a functional prototype that best exhibited these. These interactions are as follows: 
