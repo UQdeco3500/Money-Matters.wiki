@@ -1,3 +1,6 @@
+# Money Matters 
+### A Collaborative Financial Literacy Education Platform
+
 ## Problem Space
 Financial literacy across the board has been deteriorating in Australia and has only been amplified by the cost of living crises in the past few years. Our research addressed the development of financial habits and effective learning methods, as well as the current methods of money management in family units and the use of technology in enhancing a collaborative learning experience. We found that most families employ traditional physical money management methods, such as keeping their bills on the fridge or keeping money jars to avoid an ‘out of sight, out of mind’ approach. We also found that primary school-aged children generally valued instant monetary rewards and lacked interest in long-term savings. Finally, we saw that parents were enthusiastic about getting involved with their children's learning journey & valued the connection this created, but sometimes lacked the knowledge or resources to do so.
 
