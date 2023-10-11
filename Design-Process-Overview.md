@@ -70,5 +70,21 @@ In developing our prototype, the most significant social interactions were isola
 | Wiki - Ethics & Standups  | Emma Schmidley  |
 | Wiki - Design Process Overview  | Mackenzie Kerr  |
 | Conference Poster & Materials  | Tomris Ercan  |
+| How Might We Exercise  | Tomris Ercan & Max Jenkins  |
+| Location-Specific Design Framework Considerations  | Tomris Ercan  |
+| Literature Review & Research  | Tara-Jade Garnsworthy & Mackenzie Kerr  |
+| Prototype Form Research  | Emma Schmidley  |
+| User Testing  | Tara-Jade Garnsworthy  |
+| Definition of Features  | Mackenzie Kerr  |
+| Product Mockups  | Tara-Jade Garnsworthy  |
+| Storyboard & Use Case Scenarios  | Max Jenkins  |
+
+
+
+
+
+
+
+
 
 
