@@ -62,4 +62,13 @@ In developing our prototype, the most significant social interactions were isola
 * **Awareness:** The display of joint savings goals and joint weekly earnings encourages awareness in both parents and children about how their own financial behavior affects the family unit.
 
 
-# List of who did what in the project
+# Team Member Responsibilities
+| Task          | Team Member |
+| ------------- | ------------- |
+| Interface Wireframes  | Max Jenkins  |
+| Excel Prototype   | Mackenzie Kerr & Tara-Jade Garnsworthy  |
+| Wiki - Ethics & Standups  | Emma Schmidley  |
+| Wiki - Design Process Overview  | Mackenzie Kerr  |
+| Conference Poster & Materials  | Tomris Ercan  |
+
+
