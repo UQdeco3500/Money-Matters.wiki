@@ -7,9 +7,3 @@ We have identified a design opportunity to enhance parental socialisation mechan
 Physical and visual forms have proven successful and popular in encouraging interaction, conversation, awareness, and coordination of family finances for parents and children, which are crucial social factors we intend to build upon. As a result, our initial concepts involve tangible private technology that is location-specific to homes and context-diverse to accommodate unique family approaches.
 
 Our final product has been developed over the course of the semester in line with social and mobile frameworks. To learn more about our design process, please visit our [Design Process Overview]
-## Current Design
-<img width="1189" alt="Low Fidelity Prototype Page 1" src="https://github.com/UQdeco3500/Money-Matters/assets/110148713/1935a227-0541-4ff1-8dcc-c571336ec8e6">
-<img width="1189" alt="Low Fidelity Prototype Page 2" src="https://github.com/UQdeco3500/Money-Matters/assets/110148713/7446746f-6061-4274-9773-210ed85643e6">
-
-## Breakdown of Tasks
-- We will be using this [document](https://docs.google.com/document/d/1DOqghxc1DfrkThs3SSK_wCXwB0QJRjcoPKhhpNcRbsA/edit?usp=sharing) to keep track of progress and ongoing tasks
