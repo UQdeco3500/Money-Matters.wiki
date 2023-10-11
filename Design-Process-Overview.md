@@ -32,9 +32,9 @@ The below mockups show our intended interface design for individual users device
 
 ## Phase 5: Prototype Development
 In developing our prototype, the most significant social interactions were isolated in order to develop a functional prototype that best exhibited these. These interactions are as follows: 
-***Collaboration:** Both parents and children are required to jointly determine a chore list and assign values to these chores. 
-***Coordination:** Parents and children are required to tick off their own chores as they are completed, as well as working together to coordinate which joint savings goal they are going to contribute their weekly earnings to. 
-***Awareness:** The display of joint savings goals and joint weekly earnings encourages awareness in both parents and children about how thier own financial behaviour affects the family unit.
+* **Collaboration:** Both parents and children are required to jointly determine a chore list and assign values to these chores. 
+* **Coordination:** Parents and children are required to tick off their own chores as they are completed, as well as working together to coordinate which joint savings goal they are going to contribute their weekly earnings to. 
+* **Awareness:** The display of joint savings goals and joint weekly earnings encourages awareness in both parents and children about how their own financial behavior affects the family unit.
 
 
 # List of who did what in the project
