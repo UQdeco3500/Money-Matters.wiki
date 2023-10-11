@@ -14,10 +14,17 @@ In considering the experience itself, we identified a theme of collaboration whi
 
 ### How Might We? Exercise
 This exercise encouraged us to first consider the intended experience and then design features that would enable this. The result of this exercise is depicted below. 
+<img width="587" alt="HMW1" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/3270476c-68a6-40c0-942a-cd08c2d28c86">
+<img width="593" alt="HMW2" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/e9f9c390-c05b-4d17-8431-142dfc2c65b9">
+<img width="585" alt="HMW3" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/f34cc746-b44a-4916-be97-6659644eaef7">
 
 ### Storyboard
+<img width="878" alt="Storyboard" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/77bb4029-d0da-4c11-96ab-cfe31d15e195">
 
 ### Use Case Scenarios
+<img width="506" alt="UseCase1" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/74ad7f8f-712d-4296-a510-5583f6a78a20">
+<img width="502" alt="UseCase2" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/22a3ee7d-d68a-4517-9eab-e9121535f263">
+
 
 ### User interviews: Round 1
 The purpose of this interview round was to make initial contact with the target domain and to test the accuracy of the assumptions we had made based on research progress thus far. The testing plan used as well as the collected results are shown below. 
