@@ -14,14 +14,17 @@ In considering the experience itself, we identified a theme of collaboration whi
 
 ### How Might We? Exercise
 This exercise encouraged us to first consider the intended experience and then design features that would enable this. The result of this exercise is depicted below. 
+
 <img width="587" alt="HMW1" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/3270476c-68a6-40c0-942a-cd08c2d28c86">
 <img width="593" alt="HMW2" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/e9f9c390-c05b-4d17-8431-142dfc2c65b9">
 <img width="585" alt="HMW3" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/f34cc746-b44a-4916-be97-6659644eaef7">
 
 ### Storyboard
+
 <img width="878" alt="Storyboard" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/77bb4029-d0da-4c11-96ab-cfe31d15e195">
 
 ### Use Case Scenarios
+
 <img width="506" alt="UseCase1" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/74ad7f8f-712d-4296-a510-5583f6a78a20">
 <img width="502" alt="UseCase2" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/22a3ee7d-d68a-4517-9eab-e9121535f263">
 
@@ -29,10 +32,20 @@ This exercise encouraged us to first consider the intended experience and then d
 ### User interviews: Round 1
 The purpose of this interview round was to make initial contact with the target domain and to test the accuracy of the assumptions we had made based on research progress thus far. The testing plan used as well as the collected results are shown below. 
 
+<img width="645" alt="TestingPlan" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/da1a7b9e-15de-42d6-96e1-eaddd543d82a">
+<img width="483" alt="Prompt Questions" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/b5ce3e33-7b41-4a21-9a93-c2f1fcdda1ec">
+
+<img width="487" alt="Responses1" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/3addf433-c2ff-4acb-aff5-906c3e793962">
+<img width="479" alt="Responses2" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/72cfc002-dcbf-4e5a-8354-96ecb3e17617">
+<img width="495" alt="Responses3" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/f688606c-ecd7-4b36-806f-53002ad0174d">
+<img width="462" alt="Responses4" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/0f1338e4-ef88-46d4-be1f-8536472997fa">
+
 ## Phase 3: Product Form
 Based on our literature review which highlighted the importance of physical technologies when designing financial education systems, we originally intended to design a product that was located in a central space in the home such as in the kitchen, dining table or living room. This may have taken the form of an interactive screen on the fridge or dining table, or a shared device on or near the TV. Upon exploring this idea in user interviews, it was concluded that the logistics of having the platform in a communal space may be complicated (for example in an area with high foot traffic), and users would prefer a more novel form of the product that is still shared but is also portable so families can determine the most appropriate location.
 
 To accommodate this, our next iteration of the platform was a digital piggy bank which would have a large screen for families to interact with collaboratively which is shown below. The novelty of this format is appealing to the young age demographic which by extension promotes positive associations with learning, and also is portable to allow for families to move it around their space as required.
+
+
 
 ## Phase 4: Interface Design Mockups
 The below mockups show our intended interface design for individual users devices.
