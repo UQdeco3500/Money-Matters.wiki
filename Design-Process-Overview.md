@@ -1,4 +1,4 @@
-# Conference poster & Promotional Material
+# Conference Poster & Promotional Material
 # Prototype
 # Design Process
 Over the course of the semester, we have continually iterated upon our original idea as we gathered further insights about our domain. An overview of this process can be seen below.
