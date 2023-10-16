@@ -8,4 +8,4 @@ We have identified a design opportunity to enhance parental socialisation mechan
 
 Physical and visual forms have proven successful and popular in encouraging interaction, conversation, awareness, and coordination of family finances for parents and children, which are crucial social factors we intend to build upon. As a result, our initial concepts involve tangible private technology that is location-specific to homes and context-diverse to accommodate unique family approaches.
 
-Our final product has been developed over the course of the semester in line with social and mobile frameworks. To learn more about our design process, please visit our [Design Process Overview]
+Our final product has been developed over the course of the semester in line with social and mobile frameworks. To learn more about our design process, please visit our [Design Process Overview](https://github.com/UQdeco3500/Money-Matters/wiki/Design-Process-Overview)
