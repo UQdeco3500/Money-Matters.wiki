@@ -1,7 +1,8 @@
 # Conference Poster & Promotional Material
 # Prototype
-https://docs.google.com/spreadsheets/d/18EAZ9WM2Rle0nBZHo_WvEpn8MgTHY_4mECRxLyBYqUQ/edit#gid=0
-![image](https://github.com/UQdeco3500/Money-Matters/assets/109883395/40ef290b-0bd7-4924-b7f4-ed4f6520ed84)
+
+Our prototype can be accessed [here](https://docs.google.com/spreadsheets/d/18EAZ9WM2Rle0nBZHo_WvEpn8MgTHY_4mECRxLyBYqUQ/edit?usp=sharing)
+<img width="613" alt="dashboard" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/5167779c-7306-49c4-903d-9cee3331cf96">
 
 # Design Process
 Over the course of the semester, we have continually iterated upon our original idea as we gathered further insights about our domain. An overview of this process can be seen below.
