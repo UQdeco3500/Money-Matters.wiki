@@ -49,11 +49,19 @@ To accommodate this, our next iteration of the platform was a digital piggy bank
 <img width="800" alt="Mockup2" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/c817063d-dbdf-4807-be21-a3c2b5204bc4">
 
 ## Phase 4: Interface Design Mockups
-The below mockups show the progression of our interface design in response to continuous user testing over the course of the semester. The interface is a single user view which allows individuals to check off their own progress.
+The below mockups show the progression of our interface design in response to continuous user testing over the course of the semester. The interface is a single user view which allows individuals to check off their own progress. This interface was not implemented in our final prototype product as the individual experience is not conducive with promoting a social experience - however, future iterations of the product would include the below designs in combination with a shared collaborative interface.
 
+**Version 1: **
 <img width="795" alt="InterfaceV1" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/1d8563f8-99e1-4704-90a0-8cb998a3ba50">
-<img width="799" alt="InterfaceV2" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/67625848-a7b3-454d-b32a-c3aa9124bcab">
+**Change Log**
+Based on user testing results and concept refinements, a number of changes were made to this version of the interface to both better appeal to the young target demographic and also to better address social and mobile concepts. The following changes were implemented in version 2 of the interface which can be seen below. 
+* The leaderboard feature was removed as this was deemed to discourage rather than motivate children who were last on the leaderboard, due to the particularly reactive nature of the 9-11 year old target audience. This was replaced by progress bars where family members have an equal maximum number of chores to achieve, which creates equal for success in the family and does not require one family member to always come in last.
+* A higher contrast colour scheme was introduced to increase the visual appeal of the interface to children and also to allow for coloured representation of family members.
+* Action buttons were introduced for the family to collaboratively determine which of their shared goals they would like to contribute their weekly earnings to - this feature promotes both coordination and collaboration in the act of the family making a collective decision.
+* Savings goals progress is broken down into colours based on the contribution of each family member to that particular goal - this increases awareness of household contributions.
 
+**Version 2:**
+<img width="799" alt="InterfaceV2" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/67625848-a7b3-454d-b32a-c3aa9124bcab">
 
 ## Phase 5: Prototype Development
 In developing our prototype, the most significant social interactions were isolated in order to develop a functional prototype that best exhibited these. These interactions are as follows: 
