@@ -71,16 +71,18 @@ Based on user testing results and concept refinements, a number of changes were 
 ## Phase 5: Prototype Development
 In developing our prototype, the most significant social & mobile interactions were isolated in order to develop a functional prototype that best exhibited these. These interactions are as follows: 
 
-** Location Specific: ** Information will only be available in the home & representative of the household financial learnings. 
+**Location Specific:** Information will only be available in the home & representative of the household financial learnings. 
 
 **Context Specific:** The prototype is highly personalized and context-specific to the family using it, enabling customization to foster habits that align with their specific family dynamics.
 
 **Collaboration:** The prototype effectively facilitates collaboration between parents and children by facilitating families to determine a joint savings goal to which they can all contribute.
 
-**Awareness: **Through discussions about allocating money to chores, children learn about prioritizing family needs over individual wants. The negotiation process between parents and kids teaches valuable skills in price negotiation and item valuation. The prototype also breaks down each family member's contribution to the weekly earnings as well as their contribution to the joint savings goal, which fosters awareness about the individuals' contribution relative to the rest of the family.
+**Awareness:** Through discussions about allocating money to chores, children learn about prioritizing family needs over individual wants. The negotiation process between parents and kids teaches valuable skills in price negotiation and item valuation. The prototype also breaks down each family member's contribution to the weekly earnings as well as their contribution to the joint savings goal, which fosters awareness about the individuals' contribution relative to the rest of the family.
 
 **Coordination:** The importance of coordination in this context was emphasised during user testing, where users expressed their desire to allocate chores based on who is best tasked for them. The prototype allows families to customize the chores that are assigned to each person so that there is no duplication, as well as allowing families to evenly distribute workload if neccessary.
 
+# Prototype Evaluation
+(section here)
 
 # Team Member Responsibilities
 | Task          | Team Member |
