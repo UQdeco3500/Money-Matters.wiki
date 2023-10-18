@@ -66,6 +66,7 @@ Based on user testing results and concept refinements, a number of changes were 
 * Savings goals progress is broken down into colours based on the contribution of each family member to that particular goal - this increases awareness of household contributions.
 
 **Version 2:**
+
 <img width="799" alt="InterfaceV2" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/67625848-a7b3-454d-b32a-c3aa9124bcab">
 
 ## Phase 5: Prototype Development
