@@ -82,7 +82,22 @@ In developing our prototype, the most significant social & mobile interactions w
 **Coordination:** The importance of coordination in this context was emphasised during user testing, where users expressed their desire to allocate chores based on who is best tasked for them. The prototype allows families to customize the chores that are assigned to each person so that there is no duplication, as well as allowing families to evenly distribute workload if neccessary.
 
 # Prototype Evaluation
-(section here)
+The prototype was testing with a family to evaluate its ability to create a collaborative learning experience. We intended to understand the process of working together as a family to set a savings goal, negotiating who is doing what task, and then deciding how the family will save the money towards the goal.
+
+On a more granular level, our objective is to evaluate three key social concepts; these include:
+* Understand how effectively parents and children **collaborate** with the use of the prototype. 
+* Are the children developing an **awareness** about finances after using the prototype? I.e. how does their financial literacy evolve?
+* How effectively does the prototype **coordinate** family dynamics?
+
+The testing method can be seen below.
+<img width="579" alt="Screenshot 2023-10-19 at 9 22 19 am" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/93d72d6b-4fe1-41be-bda6-518c09087df7">
+
+A summary of the results of this testing round are shown below.
+<img width="578" alt="Screenshot 2023-10-19 at 9 23 05 am" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/a8800b6a-4f2c-4996-af1d-3164eced3789">
+
+Although the prototype testing demonstrated effective collaboration and coordination activities, it failed to test the children's continued engagement with the product and the formation of improved long-term financial habits. In terms of creating an engaging product that children are self-motivated to engage with, further developments to the prototype may include gamified aspects or challenges for the children to complete that incentivise them to contribute to both their family and individual goals. It is common for children to reject platforms or activities that are made to seem like mandated 'chores', and are far more likely to independently engage with a platform that has aspects that are exclusive to children such as mini-games or instant rewards for completing a task.
+
+In order to thoroughly evaluate the success of this product against the goal to foster long-term financial habits, it is necessary to test the prototype over an extended period of time - a month at least. In doing this, we would perform simple tests at the start and end of the period which would evaluate the children's inclination to save. For example, at the beginning of the period the child might be asked 'Imagine you are given $100. Would you prefer to buy a new video game this week, or wait until next week and buy new shoes?'. Children are encouraged to consider the future impact of their immediate decisions, and by asking a similar question at the end of the period, we can identify whether children have an increased desire to save rather than being solely focused on delayed gratification.
 
 # Team Member Responsibilities
 | Task          | Team Member |
