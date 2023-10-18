@@ -90,6 +90,7 @@ On a more granular level, our objective is to evaluate three key social concepts
 * How effectively does the prototype **coordinate** family dynamics?
 
 The testing method can be seen below.
+
 <img width="579" alt="Screenshot 2023-10-19 at 9 22 19 am" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/93d72d6b-4fe1-41be-bda6-518c09087df7">
 
 A summary of the results of this testing round are shown below.
