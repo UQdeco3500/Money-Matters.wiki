@@ -16,7 +16,7 @@ In this standup we raised several concerns with our tutor about whether our inte
 -	Plan and develop Python program
 -	Continue GitHub wiki documentation
 
-##Standup 2
+## Standup 2
 In this standup we presented our progress. This included the current states of our presentation materials, excel dashboard, and high-fidelity prototypes. As we were merely finalising details and finishing touches on our project, no tutor feedback was given.
 
 **Key outcomes:**
