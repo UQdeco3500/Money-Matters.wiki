@@ -1,11 +1,12 @@
 # Conference Poster & Promotional Material
 ## Conference Poster
+<img width="557" alt="Screenshot 2023-10-25 at 12 35 02 pm" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/eaeb107f-23ad-4e60-9196-071100d4f0c1">
 
-[DRAFT 2.pdf](https://github.com/UQdeco3500/Money-Matters/files/13160753/DRAFT.2.pdf)
 
 ## Promotional Brochure
 
-[Services.pdf](https://github.com/UQdeco3500/Money-Matters/files/13160758/Services.pdf)
+<img width="898" alt="Screenshot 2023-10-25 at 12 35 18 pm" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/9e09e0be-9f77-4867-81e9-698b06ba04d3">
+<img width="898" alt="Screenshot 2023-10-25 at 12 35 32 pm" src="https://github.com/UQdeco3500/Money-Matters/assets/109883395/fda31dd2-ee95-4f6d-8eec-5112a305fae5">
 
 
 # Prototype
