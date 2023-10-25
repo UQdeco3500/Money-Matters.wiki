@@ -1,4 +1,13 @@
 # Conference Poster & Promotional Material
+## Conference Poster
+
+[DRAFT 2.pdf](https://github.com/UQdeco3500/Money-Matters/files/13160753/DRAFT.2.pdf)
+
+## Promotional Brochure
+
+[Services.pdf](https://github.com/UQdeco3500/Money-Matters/files/13160758/Services.pdf)
+
+
 # Prototype
 
 Our prototype can be accessed [here.](https://docs.google.com/spreadsheets/d/18EAZ9WM2Rle0nBZHo_WvEpn8MgTHY_4mECRxLyBYqUQ/edit?usp=sharing)
